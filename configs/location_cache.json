@@ -1,61 +1,193 @@
 {
+  "ppm.nsuex.com": [
+    "🇩🇰",
+    "Denmark"
+  ],
+  "103.115.109.49": [
+    "🇹🇼",
+    "Taiwan (Province of China)"
+  ],
+  "209.74.81.28": [
+    "🇸🇬",
+    "Singapore"
+  ],
+  "199.232.22.39": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "jazzghost.com": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "meowfin.nethcloud.top": [
+    "🏳️",
+    "Unknown"
+  ],
+  "202.61.205.86": [
+    "🇩🇪",
+    "Germany"
+  ],
+  "80.66.81.78": [
+    "🇷🇺",
+    "Russian Federation"
+  ],
+  "151.101.56.7": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "45.131.5.9": [
+    "🇧🇿",
+    "Belize"
+  ],
+  "81.255.155.10": [
+    "🇫🇷",
+    "France"
+  ],
+  "126.220.82.161": [
+    "🇯🇵",
+    "Japan"
+  ],
+  "gbos2.osvp.online": [
+    "🇬🇧",
+    "United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "185.126.236.152": [
+    "🇦🇹",
+    "Austria"
+  ],
+  "bel-02.node.lumixnet.com": [
+    "🏳️",
+    "Unknown"
+  ],
+  "91.107.152.188": [
+    "🇩🇪",
+    "Germany"
+  ],
+  "ge14.cyphervpn.pro": [
+    "🇩🇪",
+    "Germany"
+  ],
+  "kr04212339.tmdsb.org": [
+    "🏳️",
+    "Unknown"
+  ],
+  "216.24.57.1": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "masir_sefid": [
+    "🏳️",
+    "Unknown"
+  ],
+  "64.188.57.161": [
+    "🇩🇪",
+    "Germany"
+  ],
   "social.klipp.su": [
     "🇩🇪",
     "Germany"
+  ],
+  "47.129.9.33": [
+    "🇸🇬",
+    "Singapore"
+  ],
+  "hy2.123266.xyz": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "144.31.113.56": [
+    "🇵🇱",
+    "Poland"
+  ],
+  "x9k-7m.se.auragg.org": [
+    "🏳️",
+    "Unknown"
+  ],
+  "140.245.74.46": [
+    "🇰🇷",
+    "Korea (the Republic of)"
+  ],
+  "109.206.241.10": [
+    "🇪🇪",
+    "Estonia"
+  ],
+  "westmusic.ojcenter.com": [
+    "🏳️",
+    "Unknown"
+  ],
+  "vn2.yuntong.click": [
+    "🇻🇳",
+    "Viet Nam"
+  ],
+  "220.135.92.105": [
+    "🇹🇼",
+    "Taiwan (Province of China)"
+  ],
+  "54.251.212.188": [
+    "🇸🇬",
+    "Singapore"
+  ],
+  "82.22.53.30": [
+    "🇮🇸",
+    "Iceland"
+  ],
+  "18.141.232.182": [
+    "🇸🇬",
+    "Singapore"
+  ],
+  "hkt.ccwink.cc": [
+    "🇭🇰",
+    "Hong Kong"
+  ],
+  "43.130.7.3": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "44.245.99.184": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "news.dd.msk.su": [
+    "🇷🇺",
+    "Russian Federation"
+  ],
+  "151.101.34.144": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "172.245.189.138": [
+    "🇺🇸",
+    "United States of America"
+  ],
+  "202.146.222.29": [
+    "🇭🇰",
+    "Hong Kong"
+  ],
+  "194.87.222.7": [
+    "🇳🇱",
+    "Netherlands (Kingdom of the)"
+  ],
+  "swed1.helper-internet.com": [
+    "🇸🇪",
+    "Sweden"
+  ],
+  "nrealistic.nn-foto.ru": [
+    "🇳🇱",
+    "Netherlands (Kingdom of the)"
+  ],
+  "61.221.84.107": [
+    "🇹🇼",
+    "Taiwan (Province of China)"
+  ],
+  "all.tellmethetrue.shop": [
+    "🇺🇸",
+    "United States of America"
   ],
   "localhost": [
     "🇺🇸",
     "United States"
   ],
-  "202.61.205.86": [
-    "🇺🇸",
-    "United States"
-  ],
-  "hu2.vpnjantit.com": [
-    "🇺🇸",
-    "United States"
-  ],
-  "85.120.228.208": [
-    "🇺🇸",
-    "United States"
-  ],
-  "ge14.cyphervpn.pro": [
-    "🇺🇸",
-    "United States"
-  ],
-  "61.221.84.107": [
-    "🇺🇸",
-    "United States"
-  ],
-  "ge1.cyphervpn.pro": [
-    "🇺🇸",
-    "United States"
-  ],
-  "89.116.250.135": [
-    "🇺🇸",
-    "United States"
-  ],
-  "199.232.22.39": [
-    "🇺🇸",
-    "United States"
-  ],
-  "vn2.yuntong.click": [
-    "🇺🇸",
-    "United States"
-  ],
-  "81.255.155.10": [
-    "🇺🇸",
-    "United States"
-  ],
-  "5.255.102.165": [
-    "🇺🇸",
-    "United States"
-  ],
-  "news.dd.msk.su": [
-    "🇺🇸",
-    "United States"
-  ],
-  "hkt.ccwink.cc": [
+  "34.219.182.57": [
     "🇺🇸",
     "United States"
   ],
@@ -63,111 +195,23 @@
     "🇺🇸",
     "United States"
   ],
-  "westmusic.ojcenter.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "45.88.43.116": [
+  "ge1.cyphervpn.pro": [
     "🇺🇸",
     "United States"
   ],
-  "all.tellmethetrue.shop": [
+  "hu2.vpnjantit.com": [
     "🇺🇸",
     "United States"
   ],
-  "ggsel.windowshouse.xyz": [
+  "mypanel.unixzone.us": [
     "🇺🇸",
     "United States"
   ],
-  "151.101.34.144": [
+  "freetg.strettenvpn.com": [
     "🇺🇸",
     "United States"
   ],
-  "64.188.57.161": [
-    "🇺🇸",
-    "United States"
-  ],
-  "54.245.180.117": [
-    "🇺🇸",
-    "United States"
-  ],
-  "singular-lark.rooster465.autos": [
-    "🏳️",
-    "Unknown"
-  ],
-  "82.22.53.30": [
-    "🇺🇸",
-    "United States"
-  ],
-  "cze-01.node.lumixnet.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "44.245.99.184": [
-    "🇺🇸",
-    "United States"
-  ],
-  "bel-02.node.lumixnet.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "38.107.234.57": [
-    "🇺🇸",
-    "United States"
-  ],
-  "80.66.81.78": [
-    "🇺🇸",
-    "United States"
-  ],
-  "fast88.screw.page": [
-    "🇺🇸",
-    "United States"
-  ],
-  "109.206.241.10": [
-    "🇺🇸",
-    "United States"
-  ],
-  "13.229.106.122": [
-    "🇺🇸",
-    "United States"
-  ],
-  "flb06181447.tmdsb.org": [
-    "🏳️",
-    "Unknown"
-  ],
-  "kr04212339.tmdsb.org": [
-    "🏳️",
-    "Unknown"
-  ],
-  "45.205.31.175": [
-    "🇺🇸",
-    "United States"
-  ],
-  "220.135.92.105": [
-    "🇺🇸",
-    "United States"
-  ],
-  "209.74.81.28": [
-    "🇺🇸",
-    "United States"
-  ],
-  "151.101.56.7": [
-    "🇺🇸",
-    "United States"
-  ],
-  "x9k-7m.se.auragg.org": [
-    "🏳️",
-    "Unknown"
-  ],
-  "54.255.220.11": [
-    "🇺🇸",
-    "United States"
-  ],
-  "126.220.82.161": [
-    "🇺🇸",
-    "United States"
-  ],
-  "45.155.103.217": [
+  "155.248.209.237": [
     "🇺🇸",
     "United States"
   ],
@@ -175,7 +219,43 @@
     "🏳️",
     "Unknown"
   ],
-  "202.146.222.174": [
+  "ru.faygo.bot": [
+    "🇺🇸",
+    "United States"
+  ],
+  "34.212.146.99": [
+    "🇺🇸",
+    "United States"
+  ],
+  "45.205.31.175": [
+    "🇺🇸",
+    "United States"
+  ],
+  "2.56.204.246": [
+    "🇺🇸",
+    "United States"
+  ],
+  "13.229.106.122": [
+    "🇺🇸",
+    "United States"
+  ],
+  "www.ignitelimit.com": [
+    "🇺🇸",
+    "United States"
+  ],
+  "singular-lark.rooster465.autos": [
+    "🏳️",
+    "Unknown"
+  ],
+  "assets.gateway-stream.com": [
+    "🇺🇸",
+    "United States"
+  ],
+  "151.101.1.194": [
+    "🇺🇸",
+    "United States"
+  ],
+  "140.233.177.48": [
     "🇺🇸",
     "United States"
   ],
@@ -183,184 +263,104 @@
     "🇺🇸",
     "United States"
   ],
-  "54.251.212.188": [
+  "45.88.43.116": [
     "🇺🇸",
     "United States"
   ],
-  "185.126.236.152": [
+  "vpn-tw-002.fastervpn.world": [
     "🇺🇸",
     "United States"
-  ],
-  "ppm.nsuex.com": [
-    "🇺🇸",
-    "United States"
-  ],
-  "199.232.78.140": [
-    "🏳️",
-    "Unknown"
-  ],
-  "aestheticperforator.ru": [
-    "🏳️",
-    "Unknown"
-  ],
-  "91.107.152.188": [
-    "🏳️",
-    "Unknown"
-  ],
-  "47.129.9.33": [
-    "🏳️",
-    "Unknown"
-  ],
-  "155.248.209.237": [
-    "🏳️",
-    "Unknown"
-  ],
-  "144.31.113.56": [
-    "🏳️",
-    "Unknown"
-  ],
-  "masir_sefid": [
-    "🏳️",
-    "Unknown"
-  ],
-  "nrealistic.nn-foto.ru": [
-    "🏳️",
-    "Unknown"
-  ],
-  "2.56.204.246": [
-    "🏳️",
-    "Unknown"
-  ],
-  "43.130.7.3": [
-    "🏳️",
-    "Unknown"
-  ],
-  "hy2-new.aspidnet.xyz": [
-    "🏳️",
-    "Unknown"
-  ],
-  "18.141.232.182": [
-    "🏳️",
-    "Unknown"
-  ],
-  "216.24.57.1": [
-    "🏳️",
-    "Unknown"
   ],
   "fn.fifapes.monster": [
     "🏳️",
     "Unknown"
   ],
-  "vpn-tw-002.fastervpn.world": [
-    "🏳️",
-    "Unknown"
+  "hy2.aspidnet.xyz": [
+    "🇺🇸",
+    "United States"
   ],
-  "172.245.189.138": [
-    "🏳️",
-    "Unknown"
+  "54.245.180.117": [
+    "🇺🇸",
+    "United States"
   ],
-  "ru.faygo.bot": [
-    "🏳️",
-    "Unknown"
+  "202.146.222.174": [
+    "🇺🇸",
+    "United States"
   ],
-  "meowfin.nethcloud.top": [
-    "🏳️",
-    "Unknown"
+  "5.255.102.165": [
+    "🇺🇸",
+    "United States"
   ],
-  "hy2.123266.xyz": [
-    "🏳️",
-    "Unknown"
+  "fast88.screw.page": [
+    "🇺🇸",
+    "United States"
   ],
-  "34.212.146.99": [
-    "🏳️",
-    "Unknown"
+  "www.multiplydose.com": [
+    "🇺🇸",
+    "United States"
   ],
-  "assets.gateway-stream.com": [
-    "🏳️",
-    "Unknown"
+  "85.120.228.208": [
+    "🇺🇸",
+    "United States"
+  ],
+  "aestheticperforator.ru": [
+    "🇺🇸",
+    "United States"
+  ],
+  "54.255.220.11": [
+    "🇺🇸",
+    "United States"
+  ],
+  "sub.anespy.xyz": [
+    "🇺🇸",
+    "United States"
+  ],
+  "netraidly.ru": [
+    "🇺🇸",
+    "United States"
+  ],
+  "89.116.250.135": [
+    "🇺🇸",
+    "United States"
+  ],
+  "hy2-new.aspidnet.xyz": [
+    "🇺🇸",
+    "United States"
+  ],
+  "ggsel.windowshouse.xyz": [
+    "🇺🇸",
+    "United States"
   ],
   "89.116.180.49": [
+    "🇺🇸",
+    "United States"
+  ],
+  "45.155.103.217": [
+    "🇺🇸",
+    "United States"
+  ],
+  "cze-01.node.lumixnet.com": [
     "🏳️",
     "Unknown"
   ],
-  "swed1.helper-internet.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "103.115.109.49": [
-    "🏳️",
-    "Unknown"
-  ],
-  "jazzghost.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "gbos2.osvp.online": [
-    "🏳️",
-    "Unknown"
-  ],
-  "194.87.222.7": [
+  "flb06181447.tmdsb.org": [
     "🏳️",
     "Unknown"
   ],
   "musicclips.videolinks.ru": [
-    "🏳️",
-    "Unknown"
+    "🇺🇸",
+    "United States"
   ],
-  "www.multiplydose.com": [
-    "🏳️",
-    "Unknown"
+  "199.232.78.140": [
+    "🇺🇸",
+    "United States"
   ],
-  "45.131.5.9": [
-    "🏳️",
-    "Unknown"
-  ],
-  "sub.anespy.xyz": [
-    "🏳️",
-    "Unknown"
-  ],
-  "202.146.222.29": [
-    "🏳️",
-    "Unknown"
-  ],
-  "151.101.1.194": [
-    "🏳️",
-    "Unknown"
-  ],
-  "www.ignitelimit.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "140.233.177.48": [
-    "🏳️",
-    "Unknown"
-  ],
-  "hy2.aspidnet.xyz": [
-    "🏳️",
-    "Unknown"
+  "38.107.234.57": [
+    "🇺🇸",
+    "United States"
   ],
   "fast_s89.screw.page": [
-    "🏳️",
-    "Unknown"
-  ],
-  "freetg.strettenvpn.com": [
-    "🏳️",
-    "Unknown"
-  ],
-  "140.245.74.46": [
-    "🏳️",
-    "Unknown"
-  ],
-  "netraidly.ru": [
-    "🏳️",
-    "Unknown"
-  ],
-  "mypanel.unixzone.us": [
-    "🏳️",
-    "Unknown"
-  ],
-  "34.219.182.57": [
-    "🏳️",
-    "Unknown"
+    "🇺🇸",
+    "United States"
   ]
 }
